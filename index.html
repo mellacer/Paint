@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Paint</title>
+  </head>
+  <body>
+    <section class="container">
+      <canvas width="900" height="600"></canvas>
+      <div class="tools">
+        <div class="tools-wrapper">
+          <section class="tool-box">
+            <button class="button-tool active" data-action="brush">
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M240-120q-45 0-89-22t-71-58q26 0 53-20.5t27-59.5q0-50 35-85t85-35q50 0 85 35t35 85q0 66-47 113t-113 47Zm230-240L360-470l358-358q11-11 27.5-11.5T774-828l54 54q12 12 12 28t-12 28L470-360Z"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <button class="button-tool" data-action="rubber">
+              <span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#000000"
+                >
+                  <path
+                    d="M690-240h190v80H610l80-80Zm-500 80-85-85q-23-23-23.5-57t22.5-58l440-456q23-24 56.5-24t56.5 23l199 199q23 23 23 57t-23 57L520-160H190Z"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <button class="button-tool">
+              <input type="color" class="input-color" />
+            </button>
+          </section>
+
+          <section class="tool-box">
+            <button class="button-size" data-size="5">
+              <span class="stroke"></span>
+            </button>
+
+            <button class="button-size" data-size="10">
+              <span class="stroke"></span>
+            </button>
+
+            <button class="button-size active" data-size="20">
+              <span class="stroke"></span>
+            </button>
+
+            <button class="button-size" data-size="30">
+              <span class="stroke"></span>
+            </button>
+          </section>
+        </div>
+        <section class="tool-box">
+          <button class="button-tool button-clear">
+            <span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#000000"
+              >
+                <path
+                  d="M280-120q-33 0-56.5-23.5T200-200v-520h-40v-80h200v-40h240v40h200v80h-40v520q0 33-23.5 56.5T680-120H280Zm80-160h80v-360h-80v360Zm160 0h80v-360h-80v360Z"
+                />
+              </svg>
+            </span>
+          </button>
+        </section>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
